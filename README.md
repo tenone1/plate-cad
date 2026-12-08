@@ -7,13 +7,14 @@ Draw flat plate parts, nest them on sheets and export DXF. For Windows 10 and 11
 ## Install
 
 1. Open [Releases](../../releases/latest) and download **Plate-CAD-Setup.msi**.
-2. Open the file. No administrator password is needed. Plate CAD opens when it is done.
+2. Open the file and choose the folder, or keep the one shown. No administrator password is needed, so folders such as Program Files will not work.
+3. Choose **Install**. Plate CAD opens when it is done.
 
 The installer is not code-signed, so Windows or your antivirus may warn about it or check it for a minute first.
 
 ## Updates
 
-Plate CAD looks for a newer version each time it opens and downloads it. Choose **Update** at the bottom right when it suits you. Your drawings, remnants and settings are kept.
+Plate CAD looks for a newer version each time it opens and downloads it. Choose **Update** at the bottom right when it suits you. It goes to the folder you chose, and your drawings, remnants and settings are kept.
 
 ## Remove
 
